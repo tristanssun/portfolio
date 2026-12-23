@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0f2236">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Big Sky Runs">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>Big Sky Runs</title>
+</head>
+<body>
+<canvas id="map" aria-label="Big Sky trail map with your position"></canvas>
+
+<div id="topbar">
+  <button id="gps" class="pill">Locating…</button>
+  <a class="pill sos" href="tel:+14069955880" aria-label="Call Big Sky ski patrol, 406-995-5880">☎ Patrol</a>
+</div>
+
+<div id="fab">
+  <button id="btnMe" aria-label="Center on me">◎</button>
+  <button id="btnIn" aria-label="Zoom in">+</button>
+  <button id="btnOut" aria-label="Zoom out">−</button>
+</div>
+
+<section id="sheet"></section>
+
+<section id="picker" hidden>
+  <div class="phead">
+    <div class="seg"><button data-k="black" class="on">◆ Blacks</button><button data-k="warm">■ Warm-ups</button></div>
+    <button id="pclose" aria-label="Close">✕</button>
+  </div>
+  <div id="plist"></div>
+</section>
+
+<script src="data.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Big Sky ski map app (static files in public/bigsky)
+      { source: "/bigsky", destination: "/bigsky/index.html", permanent: false },
       { source: "/donate", destination: "https://app.schoolfundr.org/fund/hpstucowokc", permanent: false },
       // Short links to research PDFs
       { source: "/paper", destination: "/research/single-nucleus-alzheimers-comorbidities.pdf", permanent: false },

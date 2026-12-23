@@ -1,0 +1,47 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#e9edf1;font:17px/1.3 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:#111;overscroll-behavior:none}
+button{font:inherit;color:inherit;cursor:pointer}
+#map{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;touch-action:none;display:block}
+#topbar{position:fixed;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 8px) 10px 0;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.pill{pointer-events:auto;border:0;border-radius:999px;padding:8px 14px;background:rgba(255,255,255,.95);box-shadow:0 1px 6px rgba(0,0,0,.25);font-weight:600;font-size:16px;text-decoration:none;color:#111;white-space:nowrap;max-width:68vw;overflow:hidden;text-overflow:ellipsis}
+.pill .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:#999;vertical-align:1px}
+.pill.good .dot{background:#14a44d}.pill.rough .dot{background:#e8a200}.pill.bad .dot{background:#d32f2f}
+.sos{background:#c62828;color:#fff}
+#fab{position:fixed;right:10px;display:flex;flex-direction:column;gap:8px;bottom:calc(var(--sheet,120px) + 12px)}
+#fab button{width:48px;height:48px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.3);font-size:24px;font-weight:700}
+#fab #btnMe.on{background:#1565c0;color:#fff}
+#sheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;box-shadow:0 -2px 12px rgba(0,0,0,.25);padding:10px 12px calc(env(safe-area-inset-bottom) + 10px);max-height:38vh;overflow:auto;overscroll-behavior:contain}
+.big{display:block;width:100%;border:0;border-radius:12px;background:#0f2236;color:#fff;font-weight:700;font-size:19px;padding:14px}
+.hdr{display:flex;align-items:center;gap:8px}
+.hdr .nm{font-size:20px;font-weight:800;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hdr .t{font-weight:700;color:#0f2236;white-space:nowrap}
+.hdr .x{border:0;background:#eef1f4;border-radius:10px;padding:6px 10px;font-weight:700}
+.from{margin:6px 0 2px;font-size:14px;color:#555;display:flex;align-items:center;gap:6px}
+.from select{font:inherit;font-size:14px;border:1px solid #ccd;border-radius:8px;padding:3px 6px;background:#f6f8fa;max-width:70vw}
+ol.steps{list-style:none;margin:6px 0 0;padding:0}
+ol.steps li{display:flex;gap:10px;align-items:flex-start;padding:7px 2px;border-top:1px solid #eef0f2}
+ol.steps li:first-child{border-top:0}
+.n{flex:0 0 26px;height:26px;border-radius:50%;background:#e6007e;color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.n.lift{background:#0f2236}
+.st b{font-weight:700}
+.sub{font-size:14px;color:#555;margin-top:2px}
+.c{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 6px;margin-left:4px;vertical-align:2px;white-space:nowrap}
+.c.bub{background:#dbeafe;color:#0b4aa2}.c.fast{background:#e5e7eb;color:#333}.c.slow{background:#ffe0b2;color:#8a3c00}.c.red{background:#ffd6d6;color:#9b1111}.c.q{background:#fff3c4;color:#6b5200}
+.sym{display:inline-flex;gap:2px;vertical-align:-1px;margin-right:6px}
+.sym i{display:inline-block;width:12px;height:12px}
+.sym .dia{background:#111;transform:rotate(45deg) scale(.8)}
+.sym .sq{background:#1565c0}
+.sym .cir{background:#1f9d55;border-radius:50%}
+#picker{position:fixed;inset:0;background:#fff;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+#picker[hidden]{display:none}
+.phead{display:flex;gap:8px;align-items:center;padding:10px 12px}
+.seg{flex:1;display:flex;background:#eef1f4;border-radius:12px;padding:3px}
+.seg button{flex:1;border:0;background:none;border-radius:10px;padding:10px;font-weight:700}
+.seg button.on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+#pclose{border:0;background:#eef1f4;border-radius:12px;width:46px;height:46px;font-size:20px;font-weight:700}
+#plist{overflow:auto;flex:1;padding:0 12px calc(env(safe-area-inset-bottom) + 12px)}
+#plist h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#667;margin:14px 2px 4px}
+.row{display:flex;align-items:center;width:100%;border:0;background:#f6f8fa;border-radius:12px;padding:13px 12px;margin:5px 0;text-align:left;font-weight:650}
+.row .nm{flex:1}
+.row .t{color:#555;font-weight:600;font-size:15px}
+.row.sel{outline:3px solid #e6007e}
